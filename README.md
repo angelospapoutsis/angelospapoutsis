@@ -1,6 +1,6 @@
 ### Hi there 👋 My name is Angelos Papoutsis.
 
-Security engineer and AI knowledge engineer, based in Ioannina, Greece.
+Security engineer and AI knowledge engineer, based in Thessaloniki, Greece.
 
 I work on cyber threat intelligence and on knowledge engineering with language models: turning threat
 reports into structured data (STIX 2.1, MITRE ATT&CK) and checking what the models get right and wrong.
@@ -10,6 +10,9 @@ reports into structured data (STIX 2.1, MITRE ATT&CK) and checking what the mode
 - [CTI-Casework](https://github.com/angelospapoutsis/CTI-Casework): how I work threat intelligence problems.
   Playbooks for phishing, malware and intelligence requirements, a primer on the main frameworks, NotPetya
   worked step by step, and two small Python tools (IOC extraction to STIX 2.1, ATT&CK mapping audit).
+- [agentic-cti-ontology](https://github.com/angelospapoutsis/agentic-cti-ontology): an agentic layer over an
+  LLM CTI pipeline. Text to validated STIX 2.1 bundles, correlation by embedding similarity with LangGraph agents,
+  and a knowledge graph and OWL ontology that grow with each bundle. Design, evaluation on 44 public CVEs, results.
 - [AI-projects](https://github.com/angelospapoutsis/AI-projects): machine and deep learning projects, with PyTorch, Keras and scikit-learn: image classifiers, a CNN for Fashion-MNIST, supervised and
   unsupervised learning.
 
