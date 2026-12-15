@@ -13,6 +13,9 @@ reports into structured data (STIX 2.1, MITRE ATT&CK) and checking what the mode
 - [agentic-cti-ontology](https://github.com/angelospapoutsis/agentic-cti-ontology): an agentic layer over an
   LLM CTI pipeline. Text to validated STIX 2.1 bundles, correlation by embedding similarity with LangGraph agents,
   and a knowledge graph and OWL ontology that grow with each bundle. Design, evaluation on 44 public CVEs, results.
+- [CTI-Results](https://github.com/angelospapoutsis/CTI-Results): results of a local-LLM CTI pipeline run on public
+  advisories, one folder per incident. First: SafePay ransomware (CISA AA26-293A), from a validated STIX 2.1 bundle
+  and ATT&CK mapping to tactical, operational and strategic products, each step with what it does and why.
 - [AI-projects](https://github.com/angelospapoutsis/AI-projects): machine and deep learning projects, with PyTorch, Keras and scikit-learn: image classifiers, a CNN for Fashion-MNIST, supervised and
   unsupervised learning.
 
